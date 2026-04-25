@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magical Journey for Hiba Benmazouz</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div id="custom-cursor"></div>
+
+    <!-- Navigation Sidebar -->
+    <nav id="nav-sidebar">
+        <a href="#fantasy-world" class="nav-item">🏠</a>
+        <a href="#childhood" class="nav-item">👶</a>
+        <a href="#memories" class="nav-item">📸</a>
+        <a href="#funny" class="nav-item">😂</a>
+        <a href="#achievements" class="nav-item">🏆</a>
+        <a href="#quiz-section" class="nav-item">🧠</a>
+        <a href="#secret-section" class="nav-item">🔐</a>
+    </nav>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Audio Control -->
+    <div id="audio-control" class="btn-glow">
+        <span id="music-icon">🎵</span>
+    </div>
+    
+    <!-- Background Canvas for Stars/Particles -->
+    <canvas id="bgCanvas"></canvas>
+    <div id="nebula-fog"></div>
+
+    <!-- Intro Scene -->
+    <section id="intro" class="scene active">
+        <div id="magical-star">✨</div>
+        <div class="content">
+            <h2 class="title-glow">Welcome to the Magic</h2>
+            <h1 id="typing-text"></h1>
+            <button id="enter-portal" class="btn-glow">Enter Portal</button>
+        </div>
+    </section>
+
+    <!-- Portal Transition Scene -->
+    <section id="portal-scene" class="scene">
+        <div class="portal-container">
+            <img src="magical_portal_1777074904664.png?v=2" class="portal" alt="Portal">
+        </div>
+    </section>
+
+    <!-- Main Fantasy World -->
+    <section id="fantasy-world" class="scene">
+        <header class="hero-header">
+            <h1 class="title-glow">Happy Birthday <br><span class="highlight">Hiba Benmazouz</span></h1>
+            <p class="scroll-hint">Scroll to explore the magic ↓</p>
+        </header>
+
+        <!-- Story Sections -->
+        <div class="story-container">
+            <section class="story-section" id="childhood">
+                <div class="story-content">
+                    <h2>Childhood</h2>
+                    <img src="childhood_fantasy_1777074919569.png?v=2" alt="Childhood" class="story-img">
+                    <p>Every magical story has a beginning. Yours started with wonder and joy...</p>
+                </div>
+            </section>
+
+            <section class="story-section" id="memories">
+                <div class="story-content">
+                    <h2>Beautiful Memories</h2>
+                    <img src="memory_library_1777075051943.png?v=2" alt="Memories" class="story-img">
+                    <p>A library of moments we've shared, each one more precious than the last.</p>
+                </div>
+            </section>
+
+            <section class="story-section" id="funny">
+                <div class="story-content">
+                    <h2>Funny Moments</h2>
+                    <img src="funny_moments_fantasy_1777075312772.png?v=2" alt="Funny" class="story-img">
+                    <p>The times we laughed until we couldn't breathe. Pure magic!</p>
+                </div>
+            </section>
+
+            <section class="story-section" id="achievements">
+                <div class="story-content">
+                    <h2>Achievements</h2>
+                    <img src="achievement_glory_1777075346367.png?v=2" alt="Achievements" class="story-img">
+                    <p>Watching you grow and succeed is the greatest magic of all.</p>
+                </div>
+            </section>
+        </div>
+
+        <!-- Quiz Section -->
+        <section id="quiz-section" class="story-section">
+            <div class="quiz-container card">
+                <h2>The Hiba Quiz</h2>
+                <div id="quiz-content">
+                    <!-- Quiz questions will be injected here -->
+                </div>
+                <div id="quiz-result" class="hidden"></div>
+            </div>
+        </section>
+
+        <!-- Secret Message Section -->
+        <section id="secret-section" class="story-section">
+            <div class="secret-container card">
+                <h2>A Secret Message</h2>
+                <p>Only the keeper of the key can read this.</p>
+                <div class="password-box">
+                    <input type="password" id="secret-password" placeholder="Enter Code (0101)">
+                    <button id="unlock-btn" class="btn-glow">Unlock</button>
+                </div>
+                <div id="hidden-message" class="hidden">
+                    <p class="reveal-text">You are the best sister ever ❤️</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Scene -->
+        <section id="final-scene" class="story-section">
+            <div class="final-content">
+                <h1 class="glow-msg">Happy Birthday Princess 🎉</h1>
+                <p>May your year be as magical as you are.</p>
+            </div>
+        </section>
+    </section>
+
+    <!-- Audio (Hidden) -->
+    <audio id="bg-music" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
